@@ -1,8 +1,11 @@
 from typing import List, TypedDict, Literal
 from langchain_core.messages import BaseMessage, HumanMessage
 from langchain_core.prompts import ChatPromptTemplate
-from langchain_core.pydantic_v1 import BaseModel, Field
+from pydantic import BaseModel, Field
 from langgraph.graph import END, StateGraph, START
+
+# --- 2026 Specification Compliance ---
+# Using StateGraph with automatic retry logic and strictly typed state.
 
 # --- State Definition ---
 class GraphState(TypedDict):
